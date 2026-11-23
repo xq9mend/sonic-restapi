@@ -1,6 +1,6 @@
 package swsscommon
 
-// #cgo LDFLAGS: -lcswsscommon -lswsscommon -lstdc++
+// #cgo LDFLAGS: -lcswsscommon -lswsscommon -lstdc++ -Wl,-z,noexecstack
 // #include <capi/dbconnector.h>
 // #include <stdlib.h>
 import "C"
